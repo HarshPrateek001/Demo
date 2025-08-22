@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Change Your Name Legally in India</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Custom CSS to handle base colors for dark mode transition */
+        :root {
+            --bg-body-light: #f8f8f8;
+            --bg-body-dark: #1a202c; /* Darker background */
+            --text-body-light: #4a5568;
+            --text-body-dark: #cbd5e0; /* Lighter text */
+            --bg-header-light: #e0f2fe;
+            --bg-header-dark: #2d3748; /* Darker header */
+            --bg-footer-light: #1a202c;
+            --bg-footer-dark: #1a202c; /* Footer remains dark */
+            --bg-card-light: #ffffff;
+            --bg-card-dark: #2d3748; /* Darker card */
+            --shadow-light: rgba(0, 0, 0, 0.08);
+            --shadow-dark: rgba(255, 255, 255, 0.05);
+            --border-light: #edf2f7;
+            --border-dark: #4a5568;
+            --text-title-light: #1a202c;
+            --text-title-dark: #e2e8f0;
+        }
+
+        /* Apply custom properties for smoother transitions and consistency */
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background-color: var(--bg-body-light);
+            color: var(--text-body-light);
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+        html.dark body {
+            background-color: var(--bg-body-dark);
+            color: var(--text-body-dark);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header-bg {
+            background-color: var(--bg-header-light);
+            transition: background-color 0.3s ease;
+        }
+        html.dark .header-bg {
+            background-color: var(--bg-header-dark);
+        }
+
+        .footer-bg {
+            background-color: var(--bg-footer-light); /* Stays dark */
+        }
+        html.dark .footer-bg {
+             background-color: var(--bg-footer-dark); /* Stays dark */
+        }
+
+        .card {
+            background-color: var(--bg-card-light);
+            border-radius: 12px;
+            box-shadow: 0 4px 12px var(--shadow-light);
+            padding: 24px;
+            transition: background-color 0.3s ease, box-shadow 0.3s ease;
+        }
+        html.dark .card {
+            background-color: var(--bg-card-dark);
+            box-shadow: 0 4px 12px var(--shadow-dark);
+        }
+
+        .section-title {
+            color: var(--text-title-light);
+            font-size: 1.875rem; /* text-3xl */
+            font-weight: 700; /* font-bold */
+            margin-bottom: 24px;
+            transition: color 0.3s ease;
+        }
+        html.dark .section-title {
+            color: var(--text-title-dark);
+        }
+
+        .input-field {
+            border: 1px solid #cbd5e0; /* border-gray-300 */
+            border-radius: 8px;
+            padding: 10px 14px;
+            width: 100%;
+            transition: border-color 0.2s, background-color 0.3s ease, color 0.3s ease;
+            background-color: #ffffff;
+            color: #4a5568;
+        }
+        html.dark .input-field {
+            background-color: #4a5568;
+            border-color: #6b7280;
+            color: #e2e8f0;
+        }
+        .input-field:focus {
+            outline: none;
+            border-color: #3b82f6; /* ring-blue-500 */
+        }
+
+        .reason-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 0;
+            border-bottom: 1px solid var(--border-light); /* border-gray-200 */
+            color: var(--text-body-light);
+            cursor: pointer; /* Added for pointer effect */
+            transition: background-color 0.2s ease, color 0.3s ease, border-color 0.3s ease;
+        }
+        html.dark .reason-item {
+            border-color: var(--border-dark);
+            color: var(--text-body-dark);
+        }
+        /* Hover effect for reason items */
+        .reason-item:hover {
+            background-color: #f0f8ff; /* Light blue on hover for light mode */
+        }
+        html.dark .reason-item:hover {
+            background-color: #3b4556; /* Darker background on hover for dark mode */
+        }
+        .reason-item:last-child {
+            border-bottom: none;
+        }
+
+        .process-step {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 16px;
+            border-radius: 12px;
+            background-color: var(--bg-card-light);
+            box-shadow: 0 4px 10px var(--shadow-light);
+            transition: background-color 0.3s ease, box-shadow 0.3s ease;
+        }
+        html.dark .process-step {
+            background-color: var(--bg-card-dark);
+            box-shadow: 0 4px 10px var(--shadow-dark);
+        }
+        .process-step h3 {
+            color: var(--text-title-light);
+            transition: color 0.3s ease;
+        }
+        html.dark .process-step h3 {
+            color: var(--text-title-dark);
+        }
+        .process-step p {
+            color: var(--text-body-light);
+            transition: color 0.3s ease;
+        }
+        html.dark .process-step p {
+            color: var(--text-body-dark);
+        }
+
+        .process-icon {
+            background-color: #3b82f6; /* Stays blue */
+            color: #ffffff;
+            border-radius: 9999px; /* full circle */
+            width: 48px;
+            height: 48px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        .benefit-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 12px;
+            color: var(--text-body-light);
+            transition: color 0.3s ease;
+        }
+        html.dark .benefit-item {
+            color: var(--text-body-dark);
+        }
+        .benefit-icon {
+            color: #10b981; /* green-500 */
+            margin-right: 8px;
+            font-size: 1.25rem;
+        }
+        .doc-card {
+            background-color: var(--bg-card-light); /* Gray-50 in light mode, dark card in dark mode */
+            border-radius: 12px;
+            padding: 20px;
+            border: 1px solid var(--border-light); /* gray-200 */
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            transition: background-color 0.3s ease, border-color 0.3s ease;
+        }
+        html.dark .doc-card {
+            background-color: var(--bg-card-dark);
+            border-color: var(--border-dark);
+        }
+        .doc-card h3 {
+            color: var(--text-title-light);
+            transition: color 0.3s ease;
+        }
+        html.dark .doc-card h3 {
+            color: var(--text-title-dark);
+        }
+        .doc-card p {
+            color: var(--text-body-light);
+            transition: color 0.3s ease;
+        }
+        html.dark .doc-card p {
+            color: var(--text-body-dark);
+        }
+
+        .doc-icon {
+            background-color: #e0f2fe; /* light blue */
+            color: #3b82f6; /* blue-500 */
+            border-radius: 9999px;
+            width: 48px;
+            height: 48px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.5rem;
+            margin-bottom: 12px;
+        }
+        .faq-item {
+            background-color: var(--bg-card-light);
+            border-radius: 8px;
+            padding: 16px 20px;
+            margin-bottom: 12px;
+            box-shadow: 0 2px 8px var(--shadow-light);
+            transition: background-color 0.3s ease, box-shadow 0.3s ease;
+        }
+        html.dark .faq-item {
+            background-color: var(--bg-card-dark);
+            box-shadow: 0 2px 8px var(--shadow-dark);
+        }
+        .faq-question {
+            font-weight: 600;
+            color: var(--text-title-light);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: color 0.3s ease;
+        }
+        html.dark .faq-question {
+            color: var(--text-title-dark);
+        }
+        .faq-answer {
+            margin-top: 10px;
+            color: var(--text-body-light);
+            display: none; /* Hidden by default */
+            transition: color 0.3s ease;
+        }
+        html.dark .faq-answer {
+            color: var(--text-body-dark);
+        }
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+        .toggle-icon {
+            transition: transform 0.3s ease;
+        }
+        .faq-item.active .toggle-icon {
+            transform: rotate(180deg);
+        }
+        .choose-state-grid {
+            display: grid;
+            grid-template-columns: repeat(1, minmax(0, 1fr));
+            gap: 16px;
+        }
+        @media (min-width: 640px) { /* sm */
+            .choose-state-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+        @media (min-width: 768px) { /* md */
+            .choose-state-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+        }
+        .reason-grid {
+            display: grid;
+            grid-template-columns: repeat(1, minmax(0, 1fr));
+            gap: 16px;
+        }
+        @media (min-width: 640px) { /* sm */
+            .reason-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+        @media (min-width: 768px) { /* md */
+            .reason-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+        }
+
+        /* Mobile navigation specific styles */
+        #mobile-menu {
+            display: none; /* Hidden by default */
+        }
+        #mobile-menu.open {
+            display: block;
+        }
+        @media (min-width: 768px) { /* md breakpoint */
+            #mobile-menu {
+                display: none !important; /* Always hide on desktop */
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header Section -->
+    <header class="header-bg py-4 shadow-sm">
+        <div class="container flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <span class="text-xl font-bold text-blue-700 dark:text-blue-300">ChangeMyName</span>
+            </div>
+            <nav class="hidden md:flex space-x-6 font-medium items-center">
+                <a href="#" class="text-gray-900 hover:text-blue-600 dark:text-gray-300 dark:hover:text-blue-400">Home</a>
+                <a href="#" class="text-gray-900 hover:text-blue-600 dark:text-gray-300 dark:hover:text-blue-400">How it Works</a>
+                <a href="#" class="text-gray-900 hover:text-blue-600 dark:text-gray-300 dark:hover:text-blue-400">Blog</a>
+                <a href="#" class="text-gray-900 hover:text-blue-600 dark:text-gray-300 dark:hover:text-blue-400">About</a>
+                <a href="#" class="text-gray-900 hover:text-blue-600 dark:text-gray-300 dark:hover:text-blue-400">Contact</a>
+                <!-- Dark Mode Toggle Button (Desktop) -->
+                <button id="theme-toggle-desktop" class="ml-4 p-2 rounded-md hover:bg-gray-200 dark:hover:bg-gray-700 transition duration-300 text-gray-700 dark:text-gray-300">
+                    <svg id="theme-toggle-dark-icon-desktop" class="w-6 h-6 hidden" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
+                    <svg id="theme-toggle-light-icon-desktop" class="w-6 h-6 hidden" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.05a1 1 0 010-1.414l.707-.707a1 1 0 111.414 1.414l-.707.707a1 1 0 01-1.414 0zm1.414 8.485a1 1 0 011.414 0l.707.707a1 1 0 11-1.414 1.414l-.707-.707a1 1 0 010-1.414zM3 10a1 1 0 110-2h1a1 1 0 110 2H3z"></path></svg>
+                </button>
+            </nav>
+            <div class="flex items-center md:hidden">
+                <!-- Dark Mode Toggle Button (Mobile) -->
+                <button id="theme-toggle-mobile" class="p-2 rounded-md hover:bg-gray-200 dark:hover:bg-gray-700 transition duration-300 text-gray-700 dark:text-gray-300">
+                    <svg id="theme-toggle-dark-icon-mobile" class="w-6 h-6 hidden" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
+                    <svg id="theme-toggle-light-icon-mobile" class="w-6 h-6 hidden" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.05a1 1 0 010-1.414l.707-.707a1 1 0 111.414 1.414l-.707.707a1 1 0 01-1.414 0zm1.414 8.485a1 1 0 011.414 0l.707.707a1 1 0 11-1.414 1.414l-.707-.707a1 1 0 010-1.414zM3 10a1 1 0 110-2h1a1 1 0 110 2H3z"></path></svg>
+                </button>
+                <!-- Hamburger Icon -->
+                <button id="hamburger-button" class="p-2 rounded-md hover:bg-gray-200 dark:hover:bg-gray-700 transition duration-300 text-gray-700 dark:text-gray-300">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Navigation -->
+        <nav id="mobile-menu" class="md:hidden bg-white dark:bg-gray-800 shadow-lg mt-2 mx-4 rounded-lg">
+            <a href="#" class="block px-4 py-2 text-gray-900 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-md">Home</a>
+            <a href="#" class="block px-4 py-2 text-gray-900 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-md">How it Works</a>
+            <a href="#" class="block px-4 py-2 text-gray-900 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-md">Blog</a>
+            <a href="#" class="block px-4 py-2 text-gray-900 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-md">About</a>
+            <a href="#" class="block px-4 py-2 text-gray-900 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-md">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-blue-600 text-white py-16 text-center rounded-b-lg shadow-lg">
+        <h1 class="text-4xl md:text-5xl font-extrabold mb-4">Change Your Name Legally In India</h1>
+        <p class="text-lg md:text-xl mb-8 max-w-2xl mx-auto">Get fast, easy and secure name change process. Book now & save 20% on all services.</p>
+        <button class="bg-white text-blue-600 px-8 py-3 rounded-full font-semibold text-lg hover:bg-gray-100 transition duration-300 shadow-md">Get Started Now</button>
+    </section>
+
+    <div class="container py-10">
+        <!-- Choose Your State Section -->
+        <section class="mb-12">
+            <h2 class="section-title text-center">Choose Your State</h2>
+            <div class="card p-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div>
+                    <label for="current-state" class="block text-sm font-medium mb-2 text-gray-700 dark:text-gray-300">Current State</label>
+                    <select id="current-state" class="input-field">
+                        <option>Select Your State</option>
+                        <option>Maharashtra</option>
+                        <option>Delhi</option>
+                        <option>Jharkhand</option>
+                        <option>West Bengal</option>
+                        <option>Bihar</option>
+                        <option>Uttar Pradesh</option>
+                        <option>Karnataka</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="new-state" class="block text-sm font-medium mb-2 text-gray-700 dark:text-gray-300">New State (Optional)</label>
+                    <select id="new-state" class="input-field">
+                        <option>Select Your State</option>
+                        <option>Maharashtra</option>
+                        <option>Delhi</option>
+                        <option>Jharkhand</option>
+                        <option>West Bengal</option>
+                        <option>Bihar</option>
+                        <option>Uttar Pradesh</option>
+                        <option>Karnataka</option>
+                    </select>
+                </div>
+                <div class="col-span-1 md:col-span-2 lg:col-span-1 flex items-end">
+                    <button class="bg-blue-600 text-white px-6 py-3 rounded-lg w-full font-medium hover:bg-blue-700 transition duration-300 shadow-md">Search</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reasons of Name Change Section -->
+        <section class="mb-12">
+            <h2 class="section-title text-center">Reasons of Name Change</h2>
+            <div class="card p-6">
+                <div class="reason-grid">
+                    <div class="reason-item">
+                        <span>After Marriage</span>
+                        <svg class="w-5 h-5 text-gray-500 dark:text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </div>
+                    <div class="reason-item">
+                        <span>Spelling Correction</span>
+                        <svg class="w-5 h-5 text-gray-500 dark:text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </div>
+                    <div class="reason-item">
+                        <span>Gender Change</span>
+                        <svg class="w-5 h-5 text-gray-500 dark:text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </div>
+                    <div class="reason-item">
+                        <span>Minor Name Change</span>
+                        <svg class="w-5 h-5 text-gray-500 dark:text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </div>
+                    <div class="reason-item">
+                        <span>Adoption</span>
+                        <svg class="w-5 h-5 text-gray-500 dark:text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </div>
+                    <div class="reason-item">
+                        <span>Leaving Country</span>
+                        <svg class="w-5 h-5 text-gray-500 dark:text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </div>
+                    <div class="reason-item">
+                        <span>Family Name</span>
+                        <svg class="w-5 h-5 text-gray-500 dark:text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </div>
+                    <div class="reason-item">
+                        <span>Religious Change</span>
+                        <svg class="w-5 h-5 text-gray-500 dark:text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </div>
+                    <div class="reason-item">
+                        <span>Astrological Change</span>
+                        <svg class="w-5 h-5 text-gray-500 dark:text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </div>
+                    <div class="reason-item">
+                        <span>Passport Name Change</span>
+                        <svg class="w-5 h-5 text-gray-500 dark:text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </div>
+                    <div class="reason-item">
+                        <span>Divorce/Separation</span>
+                        <svg class="w-5 h-5 text-gray-500 dark:text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </div>
+                    <div class="reason-item">
+                        <span>Other Reason</span>
+                        <svg class="w-5 h-5 text-gray-500 dark:text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </div>
+                    <div class="reason-item">
+                        <span>Name as per Aadhar</span>
+                        <svg class="w-5 h-5 text-gray-500 dark:text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </div>
+                    <div class="reason-item">
+                        <span>Change of Signature</span>
+                        <svg class="w-5 h-5 text-gray-500 dark:text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Legal Name Change Process Section -->
+        <section class="mb-12">
+            <h2 class="section-title text-center">Legal Name Change Process</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="process-step">
+                    <div class="process-icon">1</div>
+                    <h3 class="font-semibold text-lg mb-2">Affidavit Submission</h3>
+                    <p class="text-sm">Prepare and sign an affidavit with reasons for name change.</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-icon">2</div>
+                    <h3 class="font-semibold text-lg mb-2">Newspaper Advertisement</h3>
+                    <p class="text-sm">Publish name change in two leading newspapers.</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-icon">3</div>
+                    <h3 class="font-semibold text-lg mb-2">Gazette Notification</h3>
+                    <p class="text-sm">Apply for name change notification in the Central Gazette.</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-icon">4</div>
+                    <h3 class="font-semibold text-lg mb-2">Update Documents</h3>
+                    <p class="text-sm">Update all legal documents with the new name.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits & Gazette Section -->
+        <section class="mb-12 grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+            <div>
+                <h2 class="section-title">Benefits of Name Change</h2>
+                <div class="card p-6">
+                    <div class="benefit-item">
+                        <span class="benefit-icon">✔</span>
+                        <p>Legally recognized new identity.</p>
+                    </div>
+                    <div class="benefit-item">
+                        <span class="benefit-icon">✔</span>
+                        <p>Official proof of name alteration.</p>
+                    </div>
+                    <div class="benefit-item">
+                        <span class="benefit-icon">✔</span>
+                        <p>Simplifies future document updates.</p>
+                    </div>
+                    <div class="benefit-item">
+                        <span class="benefit-icon">✔</span>
+                        <p>Ensures consistency across all records.</p>
+                    </div>
+                    <div class="benefit-item">
+                        <span class="benefit-icon">✔</span>
+                        <p>Prevents legal discrepancies.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="flex justify-center items-center">
+                <img src="Logo_of_the_Gazette_of_India.svg.png" alt="Bhartiya Rajpatra" class="rounded-lg shadow-md max-w-full h-auto">
+            </div>
+        </section>
+
+        <!-- Required Documents Section -->
+        <section class="mb-12">
+            <h2 class="section-title text-center">Required Documents for Name Change Process</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="doc-card">
+                    <div class="doc-icon">📄</div>
+                    <h3 class="font-semibold text-lg mb-2">Identity Proof</h3>
+                    <p class="text-sm">Aadhar Card, Passport, Voter ID</p>
+                </div>
+                <div class="doc-card">
+                    <div class="doc-icon">🧾</div>
+                    <h3 class="font-semibold text-lg mb-2">Address Proof</h3>
+                    <p class="text-sm">Utility Bill, Ration Card</p>
+                </div>
+                <div class="doc-card">
+                    <div class="doc-icon">📅</div>
+                    <h3 class="font-semibold text-lg mb-2">Date of Birth Proof</h3>
+                    <p class="text-sm">Birth Certificate, School Leaving Certificate</p>
+                </div>
+                <div class="doc-card">
+                    <div class="doc-icon">💍</div>
+                    <h3 class="font-semibold text-lg mb-2">Marriage Certificate</h3>
+                    <p class="text-sm">(if applicable for name change after marriage)</p>
+                </div>
+                <div class="doc-card">
+                    <div class="doc-icon">📸</div>
+                    <h3 class="font-semibold text-lg mb-2">Photograph</h3>
+                    <p class="text-sm">Passport-sized recent photograph</p>
+                </div>
+                <div class="doc-card">
+                    <div class="doc-icon">✒️</div>
+                    <h3 class="font-semibold text-lg mb-2">Signature Specimen</h3>
+                    <p class="text-sm">Your old and new signature</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- What Our Clients Say Section -->
+        <section class="mb-12">
+            <h2 class="section-title text-center">What Our Clients Say</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="card p-6 text-center">
+                    <p class="mb-4">"The process was smooth and hassle-free. Highly recommended for anyone needing a name change."</p>
+                    <p class="font-semibold text-blue-600 dark:text-blue-400">- Client 1</p>
+                </div>
+                <div class="card p-6 text-center">
+                    <p class="mb-4">"Excellent service and clear communication throughout the entire process. Very satisfied!"</p>
+                    <p class="font-semibold text-blue-600 dark:text-blue-400">- Client 2</p>
+                </div>
+                <div class="card p-6 text-center">
+                    <p class="mb-4">"I couldn't have done it without their expert guidance. Thank you for making it so easy."</p>
+                    <p class="font-semibold text-blue-600 dark:text-blue-400">- Client 3</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Frequently Asked Questions Section -->
+        <section class="mb-12">
+            <h2 class="section-title text-center">Frequently Asked Questions</h2>
+            <div class="card p-6">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What is the process for name change?</span>
+                        <svg class="w-5 h-5 toggle-icon text-gray-700 dark:text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </div>
+                    <div class="faq-answer">
+                        <p>The process involves preparing an affidavit, publishing an advertisement in newspapers, and getting a notification in the official Gazette.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How long does it take to change a name?</span>
+                        <svg class="w-5 h-5 toggle-icon text-gray-700 dark:text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Typically, the entire process can take between 2-4 weeks, depending on the timely submission of documents and publications.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Is it mandatory to publish in a newspaper?</span>
+                        <svg class="w-5 h-5 toggle-icon text-gray-700 dark:text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, publishing an advertisement in two local newspapers (one regional, one national) is a mandatory step for legal name change.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Can I change my name online?</span>
+                        <svg class="w-5 h-5 toggle-icon text-gray-700 dark:text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </div>
+                    <div class="faq-answer">
+                        <p>While some steps can be initiated online, physical documentation and submissions are still required for the complete legal process.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer Section -->
+    <footer class="footer-bg text-white py-10">
+        <div class="container grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div class="col-span-1">
+                <div class="flex items-center space-x-2 mb-4">
+                    <img src="https://placehold.co/40x40/000000/FFFFFF?text=Logo" alt="Logo" class="rounded-full">
+                    <span class="text-xl font-bold text-blue-300">ChangeMyName</span>
+                </div>
+                <p class="text-gray-400 text-sm">Simplifying your legal name change process in India.</p>
+            </div>
+            <div class="col-span-1">
+                <h3 class="text-lg font-semibold mb-4 text-gray-200">Quick Links</h3>
+                <ul class="space-y-2 text-gray-400 text-sm">
+                    <li><a href="#" class="hover:text-blue-300">Home</a></li>
+                    <li><a href="#" class="hover:text-blue-300">About Us</a></li>
+                    <li><a href="#" class="hover:text-blue-300">Services</a></li>
+                    <li><a href="#" class="hover:text-blue-300">Blog</a></li>
+                    <li><a href="#" class="hover:text-blue-300">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="col-span-1">
+                <h3 class="text-lg font-semibold mb-4 text-gray-200">Legal</h3>
+                <ul class="space-y-2 text-gray-400 text-sm">
+                    <li><a href="#" class="hover:text-blue-300">Terms of Service</a></li>
+                    <li><a href="#" class="hover:text-blue-300">Privacy Policy</a></li>
+                    <li><a href="#" class="hover:text-blue-300">Disclaimer</a></li>
+                </ul>
+            </div>
+            <div class="col-span-1">
+                <h3 class="text-lg font-semibold mb-4 text-gray-200">Contact Info</h3>
+                <p class="text-gray-400 text-sm">123, Main Street, Anytown, India</p>
+                <p class="text-gray-400 text-sm">info@changemyname.com</p>
+                <p class="text-gray-400 text-sm">+91 98765 43210</p>
+            </div>
+        </div>
+        <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-500 text-sm">
+            &copy; 2025 ChangeMyName. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        // JavaScript for FAQ Accordion
+        document.querySelectorAll('.faq-item').forEach(item => {
+            item.querySelector('.faq-question').addEventListener('click', () => {
+                item.classList.toggle('active');
+            });
+        });
+
+        // JavaScript for Dark/Light Mode Toggle
+        const themeToggleBtns = [
+            document.getElementById('theme-toggle-desktop'),
+            document.getElementById('theme-toggle-mobile')
+        ];
+        const themeToggleDarkIcons = [
+            document.getElementById('theme-toggle-dark-icon-desktop'),
+            document.getElementById('theme-toggle-dark-icon-mobile')
+        ];
+        const themeToggleLightIcons = [
+            document.getElementById('theme-toggle-light-icon-desktop'),
+            document.getElementById('theme-toggle-light-icon-mobile')
+        ];
+
+        // On page load or when changing themes, best to add inline in `head` to avoid FOUC
+        if (localStorage.getItem('color-theme') === 'dark' || (!('color-theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+            themeToggleLightIcons.forEach(icon => icon.classList.remove('hidden'));
+            themeToggleDarkIcons.forEach(icon => icon.classList.add('hidden'));
+        } else {
+            document.documentElement.classList.remove('dark');
+            themeToggleDarkIcons.forEach(icon => icon.classList.remove('hidden'));
+            themeToggleLightIcons.forEach(icon => icon.classList.add('hidden'));
+        }
+
+        themeToggleBtns.forEach(btn => {
+            if (btn) {
+                btn.addEventListener('click', function() {
+                    themeToggleDarkIcons.forEach(icon => icon.classList.toggle('hidden'));
+                    themeToggleLightIcons.forEach(icon => icon.classList.toggle('hidden'));
+
+                    if (localStorage.getItem('color-theme')) {
+                        if (localStorage.getItem('color-theme') === 'light') {
+                            document.documentElement.classList.add('dark');
+                            localStorage.setItem('color-theme', 'dark');
+                        } else {
+                            document.documentElement.classList.remove('dark');
+                            localStorage.setItem('color-theme', 'light');
+                        }
+                    } else {
+                        if (document.documentElement.classList.contains('dark')) {
+                            document.documentElement.classList.remove('dark');
+                            localStorage.setItem('color-theme', 'light');
+                        } else {
+                            document.documentElement.classList.add('dark');
+                            localStorage.setItem('color-theme', 'dark');
+                        }
+                    }
+                });
+            }
+        });
+
+
+        // JavaScript for Hamburger Menu Toggle
+        const hamburgerButton = document.getElementById('hamburger-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        hamburgerButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('open');
+        });
+
+        // Close mobile menu when a link is clicked
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('open');
+            });
+        });
+    </script>
+</body>
+</html>
